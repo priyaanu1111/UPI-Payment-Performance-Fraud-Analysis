@@ -25,3 +25,9 @@ Analysis
 
 Important Note
 Fraud flags represent labels in the supplied dataset and are not independently verified real-world fraud cases.
+
+## Tableau Public Dashboard
+
+Explore the interactive dashboard here:
+
+[View UPI Payment Dashboard](https://public.tableau.com/app/profile/anu.priya8591/viz/UPIPAYMENTPERFORMANCEFRAUDRISKANALYSIS/Dashboard1?publish=yes)
