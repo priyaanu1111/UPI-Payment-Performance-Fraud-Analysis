@@ -31,3 +31,11 @@ Fraud flags represent labels in the supplied dataset and are not independently v
 Explore the interactive dashboard here:
 
 [View UPI Payment Dashboard](https://public.tableau.com/app/profile/anu.priya8591/viz/UPIPAYMENTPERFORMANCEFRAUDRISKANALYSIS/Dashboard1?publish=yes)
+
+## Dashboard Preview
+
+### Dashboard Overview
+![UPI Dashboard - Top](UPI_Dashboard_Top.png)
+
+### Dashboard Charts
+![UPI Dashboard - Bottom](UPI_Dashboard_Bottom.png)
