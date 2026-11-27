@@ -35,7 +35,9 @@ Explore the interactive dashboard here:
 ## Dashboard Preview
 
 ### Dashboard Overview
-![UPI Dashboard - Top](UPI_Dashboard_Top.png)
+![UPI Dashboard - Top](<img width="599" height="550" alt="Screenshot 2026-11-27 192334" src="https://github.com/user-attachments/assets/fbbd170e-6889-4371-83dd-6cc4557d0927" />
+)
 
 ### Dashboard Charts
-![UPI Dashboard - Bottom](UPI_Dashboard_Bottom.png)
+![UPI Dashboard - Bottom](<img width="724" height="586" alt="Screenshot 2026-11-27 192521" src="https://github.com/user-attachments/assets/7f246698-8171-4944-8e24-565c6912ac50" />
+)
